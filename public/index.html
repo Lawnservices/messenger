@@ -1,0 +1,154 @@
+<!-- 
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AIM Messenger</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="top">
+        <h2>💬 AIM Messenger</h2>
+        <span>Instant Messenger</span>
+    </header>
+
+    <main class="container">
+
+        <section class="profile">
+
+            <div class="avatar">🙂</div>
+
+            <div>
+                <h3>Mi cuenta</h3>
+                <p class="online">● Disponible</p>
+            </div>
+
+        </section>
+
+        <div class="contacts-title">
+            My Friends
+        </div>
+
+        <section class="contacts">
+
+            <div class="contact">
+                <span>🟢</span>
+                <span>Amigo 1</span>
+            </div>
+
+            <div class="contact">
+                <span>🟢</span>
+                <span>Amigo 2</span>
+            </div>
+
+            <div class="contact">
+                <span>⚪</span>
+                <span>Amigo 3</span>
+            </div>
+
+        </section>
+
+        <footer>
+            AIM Messenger 1.0
+        </footer>
+
+    </main>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIM Messenger</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="top">
+    <h2>💬 AIM Messenger</h2>
+    <span>Instant Messenger</span>
+</header>
+
+<main class="layout">
+
+    <aside class="sidebar">
+
+        <section class="profile">
+            <div class="avatar">🙂</div>
+            <div>
+                <h3>Mi cuenta</h3>
+                <p class="online">● Disponible</p>
+            </div>
+        </section>
+
+        <h3 class="contacts-title">My Friends</h3>
+
+        <div class="contact">
+            🟢 Usuario conectado
+        </div>
+
+        <p class="help">
+            Los usuarios conectados aparecerán aquí.
+        </p>
+
+    </aside>
+
+    <section class="chat">
+
+        <div class="chat-header">
+            <h3>💬 Conversación general</h3>
+            <span id="estado">Conectando...</span>
+        </div>
+
+        <div id="mensajes" class="messages">
+            <div class="system-message">
+                Bienvenido a AIM Messenger.
+            </div>
+        </div>
+
+        <div class="composer">
+
+            <input
+                type="text"
+                id="nombre"
+                placeholder="Tu nombre"
+                value="Usuario 1"
+                maxlength="30"
+            >
+
+            <div class="send-area">
+                <input
+                    type="text"
+                    id="mensaje"
+                    placeholder="Escribe tu mensaje..."
+                    maxlength="1000"
+                >
+
+                <button id="enviar">
+                    Send
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+<script src="/socket.io/socket.io.js"></script>
+<!-- <script src="http://127.0.0.1:3000/socket.io/socket.io.js"></script> -->
+<script src="js/app.js"></script>
+
+</body>
+</html>
